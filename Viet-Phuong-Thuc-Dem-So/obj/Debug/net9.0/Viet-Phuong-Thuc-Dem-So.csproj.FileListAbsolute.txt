@@ -1,0 +1,14 @@
+C:\Users\nguye\RiderProjects\Viet-Phuong-Thuc-Dem-So\Viet-Phuong-Thuc-Dem-So\bin\Debug\net9.0\Viet-Phuong-Thuc-Dem-So.exe
+C:\Users\nguye\RiderProjects\Viet-Phuong-Thuc-Dem-So\Viet-Phuong-Thuc-Dem-So\bin\Debug\net9.0\Viet-Phuong-Thuc-Dem-So.deps.json
+C:\Users\nguye\RiderProjects\Viet-Phuong-Thuc-Dem-So\Viet-Phuong-Thuc-Dem-So\bin\Debug\net9.0\Viet-Phuong-Thuc-Dem-So.runtimeconfig.json
+C:\Users\nguye\RiderProjects\Viet-Phuong-Thuc-Dem-So\Viet-Phuong-Thuc-Dem-So\bin\Debug\net9.0\Viet-Phuong-Thuc-Dem-So.dll
+C:\Users\nguye\RiderProjects\Viet-Phuong-Thuc-Dem-So\Viet-Phuong-Thuc-Dem-So\bin\Debug\net9.0\Viet-Phuong-Thuc-Dem-So.pdb
+C:\Users\nguye\RiderProjects\Viet-Phuong-Thuc-Dem-So\Viet-Phuong-Thuc-Dem-So\obj\Debug\net9.0\Viet-Phuong-Thuc-Dem-So.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nguye\RiderProjects\Viet-Phuong-Thuc-Dem-So\Viet-Phuong-Thuc-Dem-So\obj\Debug\net9.0\Viet-Phuong-Thuc-Dem-So.AssemblyInfoInputs.cache
+C:\Users\nguye\RiderProjects\Viet-Phuong-Thuc-Dem-So\Viet-Phuong-Thuc-Dem-So\obj\Debug\net9.0\Viet-Phuong-Thuc-Dem-So.AssemblyInfo.cs
+C:\Users\nguye\RiderProjects\Viet-Phuong-Thuc-Dem-So\Viet-Phuong-Thuc-Dem-So\obj\Debug\net9.0\Viet-Phuong-Thuc-Dem-So.csproj.CoreCompileInputs.cache
+C:\Users\nguye\RiderProjects\Viet-Phuong-Thuc-Dem-So\Viet-Phuong-Thuc-Dem-So\obj\Debug\net9.0\Viet-Phuong-Thuc-Dem-So.dll
+C:\Users\nguye\RiderProjects\Viet-Phuong-Thuc-Dem-So\Viet-Phuong-Thuc-Dem-So\obj\Debug\net9.0\refint\Viet-Phuong-Thuc-Dem-So.dll
+C:\Users\nguye\RiderProjects\Viet-Phuong-Thuc-Dem-So\Viet-Phuong-Thuc-Dem-So\obj\Debug\net9.0\Viet-Phuong-Thuc-Dem-So.pdb
+C:\Users\nguye\RiderProjects\Viet-Phuong-Thuc-Dem-So\Viet-Phuong-Thuc-Dem-So\obj\Debug\net9.0\Viet-Phuong-Thuc-Dem-So.genruntimeconfig.cache
+C:\Users\nguye\RiderProjects\Viet-Phuong-Thuc-Dem-So\Viet-Phuong-Thuc-Dem-So\obj\Debug\net9.0\ref\Viet-Phuong-Thuc-Dem-So.dll
